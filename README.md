@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+hi yes i use gihub
+
 <!--
 **70AthDH/70AthDH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
